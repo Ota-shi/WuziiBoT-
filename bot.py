@@ -129,7 +129,7 @@ def rk(i):
  s = sorted(DB["u"].items(), key=lambda x: x[1]["ce"]+x[1]["b"], reverse=True)
  return next((j+1 for j,(k,_) in enumerate(s) if k==str(i)), len(s)+1)
 def kb():
- return InlineKeyboardMarkup([[InlineKeyboardButton(F("Kidnap KarLo), callback_data="k")],[InlineKeyboardButton("Owner", url=f"https://t.me/{O[1:]}"), InlineKeyboardButton("Group", url=G)],[InlineKeyboardButton(F("Command"), callback_data="cmd")]])
+  return InlineKeyboardMarkup([[InlineKeyboardButton(F("Kidnap Karlo"), callback_data="k")],[InlineKeyboardButton("Owner", url="https://t.me/ownersween"), InlineKeyboardButton("Group", url="https://t.me/+9pacVks3-1djZWE1")],[InlineKeyboardButton(F("Command"), callback_data="cmd")]])
 def cmds():
  return F("Commands List\n") + F(START_CMDS)
 def group_owner_kb(bot, chat_id):
