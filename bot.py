@@ -31,7 +31,7 @@ def lv(c):
   if c<a:return l,a-c,t
  return 5,0,"Sweet Spy Legend"
 def rk(i):s=sorted(DB["u"].items(),key=lambda x:x[1]["ce"]+x[1]["b"],reverse=True);return next((j+1 for j,(k,_) in enumerate(s) if k==str(i)),len(s)+1)
-def kb():return InlineKeyboardMarkup([[InlineKeyboardButton(F("K💖 ᴋɪᴅɴᴀᴘ ᴋᴀʀʟᴏ 💫"),callback_data="k")],[InlineKeyboardButton("🧿wner",url=f"https://t.me/{O[1:]}"),InlineKeyboardButton("🌍 Group",url=G)],[InlineKeyboardButton(F("Command"),callback_data="cmd")]])
+def kb():return InlineKeyboardMarkup([[InlineKeyboardButton(F("💖 ᴋɪᴅɴᴀᴘ ᴋᴀʀʟᴏ 💫"),callback_data="k")],[InlineKeyboardButton("🧿wner",url=f"https://t.me/{O[1:]}"),InlineKeyboardButton("🌍 Group",url=G)],[InlineKeyboardButton(F("Command"),callback_data="cmd")]])
 def cmds():return F("/start - start 🌷\n/profile - profile pfp ke saath 💖\n/rank - top 10 rank 🌟\n/daily - roz free gems 💎\n/spin - spin karke jeeto 🎐\n/ship - jodi banao 💌\n/superchat - PIN 2 min 📌\n/rose - rose gift 🌹\n/crystal - crystal gift ✨\n/gems - gems gift 💎\n/secret - secret msg 👀\n/bal - balance 💸\n/bonus - bonus 🍀\n/addbal - add coins 💳\n/upi - save UPI 💳\n/withdraw - withdraw min 100 🧿\n/tops - top 10 🏆\n/paydone - coin add 🍁\n/total - admin total 🌍\n/bcast - admin broadcast 🔥")
 
 def start(u,c):
